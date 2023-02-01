@@ -2,7 +2,6 @@
 
 - ## Actions:
     - `feat`: for new functionality
-    - `feat`: for new functionality
     - `fix`: a bug fix
     - `test`: adding missing tests or correcting existing tests
     - `perf`: a code change that improves performance
