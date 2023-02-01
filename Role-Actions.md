@@ -18,7 +18,7 @@
 |             | See page with users |
 |             | Delete user |
 |             | * Invite user |
-|             | * Appruves for Mentee/RM/Expert actions |
+|             | * Approves for Mentee/RM/Expert actions |
 | Admin       | See page with talks  |
 |             | See page with users |
 |             | Delete user |
